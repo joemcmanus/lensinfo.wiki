@@ -14,3 +14,4 @@ Matplotlib: http://matplotlib.org/
 Example usage and output:
 
 lensinfo.py vacationPics
+![](https://lh3.googleusercontent.com/-vVvPaGukrCo/VU2TyUUjphI/AAAAAAAAV7Q/e4v1iJu3D_E/s800/lenses2015.png)
