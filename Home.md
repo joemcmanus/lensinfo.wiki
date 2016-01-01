@@ -75,7 +75,7 @@ To ignore a specific lens, type the exact name of the lens enclosed in quotes an
     | OLYMPUS M.60mm F2.8 Macro |   99  |
     +---------------------------+-------+
     +------+-------+
-    | Lens | Count |
+    | Body | Count |
     +------+-------+
     | E-M1 |  3146 |
     | E-M5 |  908  |
