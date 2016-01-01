@@ -1,6 +1,7 @@
 LensInfo.py is a python script that reads lens info out of EXIF data to create graphs of the camera, lenses and focal length used. 
 
 Usage is:
+
     sazed:lensinfo joe$ ./lensinfo.py -h
     usage: lensinfo.py [-h] [--ignore IGNORE] [--text] [--version] path
         
@@ -82,7 +83,8 @@ To ignore a specific lens, type the exact name of the lens enclosed in quotes an
     Skipped 330 photos from ignore list.
 ![](https://lh3.googleusercontent.com/-z68HCLa_Y1Y/VoXl98FAIpI/AAAAAAAAYes/qj5jvZ6p5Ps/s800-Ic42/PicByLens2015.png)
 ![](https://lh3.googleusercontent.com/-kmoHcnnmwf4/VoXl9piQb1I/AAAAAAAAYeo/xwbObjT21gM/s800-Ic42/PicByFocalLength2015.png)
-Requires matplotlib, scipy & exifread.
+
+Requires matplotlib, scipy, prettytable & exifread. I would just use pip to install them all... or download, whatever floats your boat. 
 
 Scipy : http://www.scipy.org/install.html
 
@@ -90,10 +92,7 @@ Exifread: https://pypi.python.org/pypi/ExifRead
 
 Matplotlib: http://matplotlib.org/
 
-Example usage and output:
-
-./lensinfo.py vacationPics
-
+PrettyTable: https://github.com/dprince/python-prettytable
 
 
 
