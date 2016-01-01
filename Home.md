@@ -9,11 +9,11 @@ Usage is:
     
     positional arguments:
     path             Specify a path to the file or directory to read,
-                       directories recurse.
+                     directories will recurse.
     
     optional arguments:
       -h, --help       show this help message and exit
-      --ignore IGNORE  Comma seperated list of lenses to ignore, --ignore "Olympus
+      --ignore IGNORE  Comma separated list of lenses to ignore, --ignore "Olympus
                        8mm","OLYMPUS M.17mm F1.8"
       --text           Print only text
       --version        show program's version number and exit
