@@ -35,7 +35,7 @@ To read all files in a directory specify the directory name.
     | OLYMPUS M.12-40mm F2.8 |   7   |
     +------------------------+-------+
     +------+-------+
-    | Lens | Count |
+    | Body | Count |
     +------+-------+
     | E-M1 |   23  |
     +------+-------+
